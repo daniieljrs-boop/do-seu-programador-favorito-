@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Para você ❤️</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #ff758c, #ff7eb3);
+      font-family: Arial, sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      color: white;
+      text-align: center;
+    }
+
+    .card {
+      background: rgba(0, 0, 0, 0.3);
+      padding: 30px;
+      border-radius: 20px;
+      max-width: 400px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 0 20px rgba(0,0,0,0.2);
+      animation: fadeIn 2s ease;
+    }
+
+    h1 {
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 18px;
+      line-height: 1.5;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 10px;
+      background: white;
+      color: #ff4e78;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px);}
+      to { opacity: 1; transform: translateY(0);}
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+    <h1>Oi, meu amor ❤️</h1>
+    <p id="texto">
+      Eu fiz isso aqui só pra você…<br><br>
+      Porque mesmo quando eu não estiver por perto, eu quero que você lembre o quanto é especial pra mim.<br><br>
+      Se estiver com saudade, lê isso e lembra: você nunca está sozinha… eu tô com você, de alguma forma. 💖
+    </p>
+
+    <button onclick="mudarTexto()">Clique aqui 💌</button>
+  </div>
+
+  <script>
+    function mudarTexto() {
+      document.getElementById("texto").innerHTML =
+      "Eu gosto de você de um jeito que nem sei explicar direito...<br><br>" +
+      "Mas sei que é real, é forte, e me faz querer estar mais perto de você todos os dias.<br><br>" +
+      "Se você abriu isso, é porque sentiu minha falta... e eu também sinto a sua. ❤️";
+    }
+  </script>
+
+</body>
+</html>
